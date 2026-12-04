@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/35871087/README.1.md)
+
 # oop-workshop
 
 Console application for Sønderborg's library: a digital platform to manage and share a collection of digital media (e-books, movies, songs, video games, apps, podcasts and images).
@@ -200,8 +200,7 @@ The non-functional requirements about C\# and the console environment decide the
 | Everything an Employee can do. Additionally views, creates, updates and deletes Borrowers and Employees. | Library User  |
 
 ## 2.5 UML class diagram
-
-```
+````mermaid
 classDiagram
     direction TB
 
