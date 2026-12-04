@@ -367,6 +367,6 @@ classDiagram
     Library "1" o-- "0..*" User
     ConsoleUI --> Library
     ConsoleUI --> InputValidator
-```
+````
 
 *AI may have been used in making of this document.*
